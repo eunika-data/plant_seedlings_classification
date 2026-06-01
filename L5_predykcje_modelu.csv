@@ -1,0 +1,714 @@
+path,true_label,pred_label,true_class,pred_class,correct
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\91c33cc1c.png,5,8,Fat Hen,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\d5d909ed5.png,11,11,Sugar beet,Sugar beet,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Maize\2b968a9e0.png,7,7,Maize,Maize,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Cleavers\c30be2849.png,2,2,Cleavers,Cleavers,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Maize\2bc5905e2.png,7,7,Maize,Maize,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\060f69cd9.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Black-grass\25daae389.png,0,8,Black-grass,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common wheat\792c9887d.png,4,4,Common wheat,Common wheat,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\85637dbdc.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\1a5c28e0a.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\5e72c6e8f.png,5,3,Fat Hen,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\ea257f436.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\911a91de2.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Shepherds Purse\416478ca2.png,9,8,Shepherds Purse,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\e44eed3d0.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\14a9e3564.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Cleavers\cd17d9cd6.png,2,2,Cleavers,Cleavers,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\4e8f9790e.png,11,11,Sugar beet,Sugar beet,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\0e51b1876.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\46d1f9c49.png,6,3,Loose Silky-bent,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\3a39e5bc5.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\dbd132843.png,8,3,Scentless Mayweed,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\603618ce8.png,11,11,Sugar beet,Sugar beet,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Black-grass\ea85eb4a1.png,0,4,Black-grass,Common wheat,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\1f6df012f.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\375e964fd.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Shepherds Purse\7492af3d3.png,9,3,Shepherds Purse,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\6749e8eec.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\deb23c029.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Shepherds Purse\afb08d410.png,9,8,Shepherds Purse,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\c926ade1d.png,5,3,Fat Hen,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Black-grass\48141d6a7.png,0,6,Black-grass,Loose Silky-bent,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Shepherds Purse\28a237418.png,9,3,Shepherds Purse,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Black-grass\e67dbce63.png,0,0,Black-grass,Black-grass,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\b349deff8.png,8,3,Scentless Mayweed,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\86a747d04.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\b13a3aa91.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\b6466cc30.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\a49930f40.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\04142acb9.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\4b33a6880.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\02beb950e.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\c1350e0ae.png,5,5,Fat Hen,Fat Hen,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Shepherds Purse\1a067ec6e.png,9,9,Shepherds Purse,Shepherds Purse,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\f9aca9f1f.png,6,3,Loose Silky-bent,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\3ffc2f66d.png,5,5,Fat Hen,Fat Hen,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\1e44da887.png,11,11,Sugar beet,Sugar beet,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\3ac434ccd.png,5,11,Fat Hen,Sugar beet,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common wheat\bad392832.png,4,4,Common wheat,Common wheat,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\c013688a9.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\e850905dd.png,8,3,Scentless Mayweed,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\c167ddff0.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\23316b4b0.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\2e025ece6.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\f71a65a08.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\1bdfd2206.png,11,11,Sugar beet,Sugar beet,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Shepherds Purse\950c3e930.png,9,3,Shepherds Purse,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\143e09ce6.png,5,5,Fat Hen,Fat Hen,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\e32fdd03a.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\6325fd82b.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\b0398be3d.png,5,9,Fat Hen,Shepherds Purse,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\0f17ed2f7.png,11,11,Sugar beet,Sugar beet,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\3f5dfb308.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\8a53a8d6f.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\5684aa726.png,6,0,Loose Silky-bent,Black-grass,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\709ff44b4.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\e7bed72a5.png,11,3,Sugar beet,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Shepherds Purse\a0ec33869.png,9,8,Shepherds Purse,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\d6515ed79.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\d211c4f89.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Cleavers\4444af894.png,2,2,Cleavers,Cleavers,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\e1be6ab61.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\2eb6d7f8e.png,5,5,Fat Hen,Fat Hen,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Black-grass\0d28c429b.png,0,0,Black-grass,Black-grass,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\b983cb52d.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Cleavers\184e9eb16.png,2,3,Cleavers,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Black-grass\ed17d766b.png,0,0,Black-grass,Black-grass,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\c09b10389.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\137d1ed87.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\a4daf7050.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\fe801c9c0.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\6c2a49621.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\b39cf3ed0.png,6,0,Loose Silky-bent,Black-grass,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common wheat\2c4813e68.png,4,4,Common wheat,Common wheat,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Shepherds Purse\638b6a858.png,9,3,Shepherds Purse,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\d512071bd.png,8,3,Scentless Mayweed,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\126d55392.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\b44f9e223.png,11,2,Sugar beet,Cleavers,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Cleavers\4b9125e90.png,2,8,Cleavers,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Cleavers\5543b3415.png,2,5,Cleavers,Fat Hen,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Black-grass\d622ca3d2.png,0,6,Black-grass,Loose Silky-bent,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\a8045aea3.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\45d74776a.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\d199b75a6.png,5,2,Fat Hen,Cleavers,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\eef749129.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\f1258d04a.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Shepherds Purse\eae41be4f.png,9,3,Shepherds Purse,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\8c1d546d9.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\ec6e6cfdb.png,8,3,Scentless Mayweed,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common wheat\096ec46ec.png,4,4,Common wheat,Common wheat,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\ea6e91be6.png,5,7,Fat Hen,Maize,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\2f83f3ebd.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Shepherds Purse\896a23ea3.png,9,3,Shepherds Purse,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\83ac9fba2.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\5fa533084.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\385a498a1.png,1,2,Charlock,Cleavers,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\30a166665.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\6b666de44.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Black-grass\850a09a6b.png,0,0,Black-grass,Black-grass,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common wheat\30c632d2a.png,4,4,Common wheat,Common wheat,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\dc467ebaa.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\c206f4602.png,5,4,Fat Hen,Common wheat,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\1c4f59d14.png,5,5,Fat Hen,Fat Hen,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\2a62cd782.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\8b4c2df1f.png,11,11,Sugar beet,Sugar beet,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\9c55fa55a.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\ea7e6ec7f.png,5,11,Fat Hen,Sugar beet,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common wheat\a53419433.png,4,4,Common wheat,Common wheat,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\ef255fde9.png,3,8,Common Chickweed,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\34651cf34.png,11,5,Sugar beet,Fat Hen,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Black-grass\0183fdf68.png,0,6,Black-grass,Loose Silky-bent,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\840018e57.png,5,5,Fat Hen,Fat Hen,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\bcb9e211a.png,5,5,Fat Hen,Fat Hen,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\e1783ecc3.png,5,5,Fat Hen,Fat Hen,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\d09f9b311.png,5,5,Fat Hen,Fat Hen,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\3ab7ac054.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\7abe4427d.png,5,5,Fat Hen,Fat Hen,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\dff210db9.png,5,5,Fat Hen,Fat Hen,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\1640f4ae3.png,3,8,Common Chickweed,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Black-grass\69ad6773e.png,0,5,Black-grass,Fat Hen,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\94af3e45a.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\e33673091.png,3,8,Common Chickweed,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\72f587775.png,1,8,Charlock,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\de2cf9517.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\ffa401155.png,11,11,Sugar beet,Sugar beet,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\17199b5a7.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Black-grass\ed4b42936.png,0,6,Black-grass,Loose Silky-bent,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\830455097.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\0cc84e7b2.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\f81c60e7b.png,1,8,Charlock,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\fb78383ae.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\8a748cf8b.png,5,5,Fat Hen,Fat Hen,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\2b7768772.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Cleavers\db735ff97.png,2,8,Cleavers,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\517dd299e.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\62d1b63f3.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common wheat\eb08e6794.png,4,4,Common wheat,Common wheat,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\476068dcb.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Maize\a37e7b7db.png,7,7,Maize,Maize,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\38cc62ed1.png,5,6,Fat Hen,Loose Silky-bent,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\7129784a9.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\10fc19a04.png,8,3,Scentless Mayweed,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\6530d3c24.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\ff202577d.png,5,5,Fat Hen,Fat Hen,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\ae0dc5708.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\ae1c97a42.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\151a67732.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Shepherds Purse\6fe09ced5.png,9,1,Shepherds Purse,Charlock,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\af8a6280c.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\e513efb9a.png,6,0,Loose Silky-bent,Black-grass,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\f394b73f6.png,3,8,Common Chickweed,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\d690ebc8b.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\29bbab238.png,11,11,Sugar beet,Sugar beet,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\75dcfc459.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Maize\abadd72ab.png,7,7,Maize,Maize,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\aa8778e2d.png,3,8,Common Chickweed,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\e28fd1de4.png,1,8,Charlock,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\88a48f427.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\2a3777469.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\57df08978.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\17bcc04ba.png,11,8,Sugar beet,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\efaab2370.png,5,2,Fat Hen,Cleavers,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\ddb90e66a.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\a1f60fe38.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\0e4df9f15.png,5,5,Fat Hen,Fat Hen,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Cleavers\9b35827fa.png,2,2,Cleavers,Cleavers,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\57914613f.png,5,3,Fat Hen,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\b7e5943b5.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\95b1c779f.png,6,0,Loose Silky-bent,Black-grass,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\134db7c0e.png,5,3,Fat Hen,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\eeee9e96c.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\7d3b1def6.png,8,3,Scentless Mayweed,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\1c0322399.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\ac6625b0f.png,5,11,Fat Hen,Sugar beet,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\809f6f322.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\fdc682350.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\a012863ce.png,11,11,Sugar beet,Sugar beet,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\48ed4a318.png,6,4,Loose Silky-bent,Common wheat,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\3cc7097d1.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\2b03e0abc.png,10,11,Small-flowered Cranesbill,Sugar beet,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\c2ab91ad2.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\4d6cbfb1e.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\bb63894a1.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Shepherds Purse\8a3902c95.png,9,3,Shepherds Purse,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common wheat\7d6424a0c.png,4,4,Common wheat,Common wheat,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\d63de4d6b.png,11,11,Sugar beet,Sugar beet,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\5906bcd76.png,8,3,Scentless Mayweed,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\21689ecb6.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\a7864d8f3.png,10,3,Small-flowered Cranesbill,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\78730a816.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\9d63dc050.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\c74732b65.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\2e4ca7f12.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\8d6288d95.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\c9a504525.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\6e54ab8b9.png,5,8,Fat Hen,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\d6c2bcfe8.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\dee2a5307.png,6,0,Loose Silky-bent,Black-grass,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\1ea60c734.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\fd5021432.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\9a8bb2fff.png,11,8,Sugar beet,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Black-grass\0d1a9985f.png,0,4,Black-grass,Common wheat,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\35655c594.png,5,7,Fat Hen,Maize,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\874893994.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\58debe1da.png,11,11,Sugar beet,Sugar beet,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\009004da3.png,5,0,Fat Hen,Black-grass,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\6d80eac2a.png,8,3,Scentless Mayweed,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\c9fa2e553.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\cd9bc8c1f.png,8,3,Scentless Mayweed,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Black-grass\0e91f92a1.png,0,0,Black-grass,Black-grass,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\78654e936.png,11,11,Sugar beet,Sugar beet,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Black-grass\dd091a2a9.png,0,5,Black-grass,Fat Hen,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\70aa9e547.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\2fa8935f8.png,10,7,Small-flowered Cranesbill,Maize,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\065757bb0.png,6,0,Loose Silky-bent,Black-grass,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Cleavers\cf285e97d.png,2,5,Cleavers,Fat Hen,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\d210b0125.png,5,5,Fat Hen,Fat Hen,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Cleavers\0920492fd.png,2,8,Cleavers,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Shepherds Purse\74bb3f0c1.png,9,3,Shepherds Purse,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\fa99ad032.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\5c44bf540.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\0ae9acf83.png,8,3,Scentless Mayweed,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\1b89f07b8.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\c5b5a2f6f.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\5bdfa3a44.png,5,1,Fat Hen,Charlock,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\fca3c13ca.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Black-grass\6182bd48c.png,0,6,Black-grass,Loose Silky-bent,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common wheat\ab8a5145f.png,4,4,Common wheat,Common wheat,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\083a8c7d2.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\7b5ff3a68.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Cleavers\78dde1704.png,2,1,Cleavers,Charlock,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\1247e28dc.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\071907a13.png,10,3,Small-flowered Cranesbill,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\8032a7f05.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\3fb764193.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\6e31a4a1b.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\2ed7d6a89.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\97907da1a.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common wheat\854146480.png,4,8,Common wheat,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\370af1cdd.png,5,5,Fat Hen,Fat Hen,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\d4e30eb20.png,6,8,Loose Silky-bent,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Shepherds Purse\b5bc245d4.png,9,8,Shepherds Purse,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Cleavers\58be08e22.png,2,2,Cleavers,Cleavers,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Maize\4ef677ce4.png,7,7,Maize,Maize,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Shepherds Purse\75d522cd3.png,9,3,Shepherds Purse,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\b32f49c26.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\bdc8e6025.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Shepherds Purse\a27721a9b.png,9,3,Shepherds Purse,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\2a1966ff8.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\07636139b.png,5,5,Fat Hen,Fat Hen,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\420e17575.png,5,3,Fat Hen,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\78757ce29.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\a0b1ab201.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\dc623538a.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\4387157f1.png,6,0,Loose Silky-bent,Black-grass,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\ee111c2ae.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\2071d617e.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\0a26afdf8.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\e9e0e6feb.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\c6e95a334.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Maize\18a235096.png,7,7,Maize,Maize,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\f52937aa1.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\915689d7d.png,11,3,Sugar beet,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Black-grass\461feacba.png,0,6,Black-grass,Loose Silky-bent,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Black-grass\3dc08a0f7.png,0,0,Black-grass,Black-grass,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Black-grass\34a672a63.png,0,4,Black-grass,Common wheat,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\4839e4577.png,11,11,Sugar beet,Sugar beet,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\7278694d0.png,11,11,Sugar beet,Sugar beet,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Black-grass\2269e0a1e.png,0,6,Black-grass,Loose Silky-bent,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\7e6037c88.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\fa468d955.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\d974f1537.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\8689b3765.png,5,5,Fat Hen,Fat Hen,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\6dd8febb5.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\1da9ac0ba.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\1b7110883.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\9d13632b9.png,11,11,Sugar beet,Sugar beet,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\79933186c.png,5,5,Fat Hen,Fat Hen,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\1f14ed265.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\8692526d1.png,10,8,Small-flowered Cranesbill,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Maize\23775190c.png,7,8,Maize,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\6d78ef24f.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\ba5c8f87f.png,5,8,Fat Hen,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Black-grass\3fb361e79.png,0,0,Black-grass,Black-grass,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common wheat\c97e74bd0.png,4,4,Common wheat,Common wheat,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\0704bc02b.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\0bccfe309.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\4ef7552f4.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Shepherds Purse\65ab41503.png,9,9,Shepherds Purse,Shepherds Purse,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\0331a0d41.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common wheat\b8525b55d.png,4,4,Common wheat,Common wheat,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\7b4e40d34.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Cleavers\41da62977.png,2,2,Cleavers,Cleavers,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\09be59300.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\97aee87ec.png,10,1,Small-flowered Cranesbill,Charlock,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Cleavers\0515bc601.png,2,2,Cleavers,Cleavers,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Maize\eefba9376.png,7,7,Maize,Maize,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\4dcd59e5b.png,11,11,Sugar beet,Sugar beet,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Black-grass\b9dfffe2a.png,0,0,Black-grass,Black-grass,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\240ad1daf.png,6,0,Loose Silky-bent,Black-grass,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\7195021a5.png,5,5,Fat Hen,Fat Hen,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Black-grass\da5082ce2.png,0,0,Black-grass,Black-grass,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\731cd4d26.png,8,3,Scentless Mayweed,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\cba7f2307.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Black-grass\b937353c0.png,0,6,Black-grass,Loose Silky-bent,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Cleavers\c0784c573.png,2,8,Cleavers,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\463ec2b22.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\63ac8cb8b.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\14bea63ea.png,6,4,Loose Silky-bent,Common wheat,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\2db36f1a0.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\4be536f13.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\6f7c00476.png,5,3,Fat Hen,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\7b04759cc.png,11,11,Sugar beet,Sugar beet,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\49a407787.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\52e82d773.png,5,11,Fat Hen,Sugar beet,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\27d08b6f9.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\273a79f87.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\078d42d74.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\629185134.png,5,5,Fat Hen,Fat Hen,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Maize\cdcb0f735.png,7,7,Maize,Maize,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Black-grass\675a6956e.png,0,0,Black-grass,Black-grass,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\c024ba394.png,11,8,Sugar beet,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\bbee46239.png,5,5,Fat Hen,Fat Hen,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\7e8c89d30.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Maize\642e055ee.png,7,7,Maize,Maize,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\58e22d25a.png,10,8,Small-flowered Cranesbill,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\2c25bee0b.png,5,5,Fat Hen,Fat Hen,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common wheat\597d0557e.png,4,5,Common wheat,Fat Hen,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Cleavers\06f447848.png,2,8,Cleavers,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\19ae90c5c.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\18dbd6d8c.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Shepherds Purse\9617b5025.png,9,8,Shepherds Purse,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common wheat\aa7edaf4c.png,4,4,Common wheat,Common wheat,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\1a570b7db.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Cleavers\da38229c7.png,2,8,Cleavers,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\9c383ae53.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\7e3aa91d2.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\559dae100.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\084a9cb18.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\e0308226e.png,5,5,Fat Hen,Fat Hen,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\d99fa0e0b.png,5,5,Fat Hen,Fat Hen,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\92be2b26d.png,11,11,Sugar beet,Sugar beet,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\a1eced3b5.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\517c2f5ab.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Cleavers\09da4f213.png,2,8,Cleavers,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\af005febb.png,3,8,Common Chickweed,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\b07391323.png,5,5,Fat Hen,Fat Hen,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\979a39f22.png,11,8,Sugar beet,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Cleavers\c336c8da6.png,2,2,Cleavers,Cleavers,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Black-grass\e7d7e6351.png,0,0,Black-grass,Black-grass,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\00d030ea0.png,10,3,Small-flowered Cranesbill,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\c80847076.png,11,11,Sugar beet,Sugar beet,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Maize\fb6328acb.png,7,7,Maize,Maize,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\75902535c.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\9c05edbce.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\77b27933d.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common wheat\1e3f2459f.png,4,4,Common wheat,Common wheat,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\84e4249ae.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Black-grass\f20bf670a.png,0,4,Black-grass,Common wheat,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\bd4304980.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Cleavers\1c801fa69.png,2,2,Cleavers,Cleavers,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\085df38fb.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\a34a04820.png,6,2,Loose Silky-bent,Cleavers,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\f75f5a9d1.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\5e5d9f92f.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\d7954bb16.png,6,0,Loose Silky-bent,Black-grass,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\92bd3b2b7.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Shepherds Purse\3f6c41870.png,9,3,Shepherds Purse,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\dbcc62b36.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\754cc58bf.png,11,11,Sugar beet,Sugar beet,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Cleavers\5010487f2.png,2,1,Cleavers,Charlock,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\6956b6e58.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\93806ccdb.png,6,0,Loose Silky-bent,Black-grass,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\180a7bc07.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\066395555.png,5,5,Fat Hen,Fat Hen,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Black-grass\a5f23b59f.png,0,0,Black-grass,Black-grass,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Shepherds Purse\97bfbdcf0.png,9,8,Shepherds Purse,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\6aae02cb3.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\99f80eb00.png,1,9,Charlock,Shepherds Purse,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Maize\665b921f2.png,7,8,Maize,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\0f96904f8.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\5a141b349.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Maize\8bfe6860d.png,7,1,Maize,Charlock,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\7b0586012.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\a9e3465f8.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\27d971fd0.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\8a8b1f0fd.png,5,0,Fat Hen,Black-grass,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common wheat\4a65b156c.png,4,5,Common wheat,Fat Hen,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\97ab5baf0.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\ea239a8cd.png,5,3,Fat Hen,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\a6805e809.png,11,11,Sugar beet,Sugar beet,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\f2a87f91f.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\8ea94061e.png,8,3,Scentless Mayweed,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Maize\ac3de5925.png,7,7,Maize,Maize,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\57ebf5927.png,11,11,Sugar beet,Sugar beet,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\b901006cb.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Black-grass\3b7d1fe82.png,0,6,Black-grass,Loose Silky-bent,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\ba2cfd858.png,1,2,Charlock,Cleavers,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\87f4dcfe7.png,11,11,Sugar beet,Sugar beet,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\61a79f4a1.png,8,3,Scentless Mayweed,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Cleavers\00df90ed6.png,2,2,Cleavers,Cleavers,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\4358bc332.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Cleavers\c4a974463.png,2,2,Cleavers,Cleavers,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Black-grass\455546801.png,0,0,Black-grass,Black-grass,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\7dd728ef8.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Cleavers\7da015f0a.png,2,8,Cleavers,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Cleavers\a26d6a898.png,2,8,Cleavers,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\5c6fb9849.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\f6a86d328.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Black-grass\840a7ed59.png,0,0,Black-grass,Black-grass,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\d4db82d2c.png,11,3,Sugar beet,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\9bfa9d719.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\51adc8b21.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common wheat\68c176337.png,4,4,Common wheat,Common wheat,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\e18f7124b.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\fe7373785.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\c1b1e4f9d.png,1,10,Charlock,Small-flowered Cranesbill,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\3bf4f0c04.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Cleavers\aa2c378e7.png,2,5,Cleavers,Fat Hen,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\f0ced8a62.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Black-grass\54c6dbde4.png,0,0,Black-grass,Black-grass,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Shepherds Purse\07f867aa5.png,9,8,Shepherds Purse,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\22cd06b64.png,5,3,Fat Hen,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\05f76f20c.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Maize\2b7549816.png,7,7,Maize,Maize,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\ccda21dc0.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\eb48a3979.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Maize\84ba8107f.png,7,7,Maize,Maize,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\22429fb19.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\64a4abfca.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\56f69db16.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\c8c89b850.png,8,3,Scentless Mayweed,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\762fc13b0.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\e07e7b55b.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\b5f074be0.png,6,0,Loose Silky-bent,Black-grass,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\c0b85294c.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\d3e90a2e9.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\3e9d61115.png,11,7,Sugar beet,Maize,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\ab3d174fc.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Black-grass\31958c132.png,0,0,Black-grass,Black-grass,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\a880d32f3.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\c5688e1f8.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\4bf7c65dd.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\4609dd9e5.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\cb698f0ea.png,5,5,Fat Hen,Fat Hen,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Cleavers\f60e82a03.png,2,2,Cleavers,Cleavers,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\549c186a8.png,8,4,Scentless Mayweed,Common wheat,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\8d4967856.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\4b62b3e51.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common wheat\602b2a010.png,4,4,Common wheat,Common wheat,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Shepherds Purse\3fd1a2e97.png,9,3,Shepherds Purse,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\6e64646e7.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\e9dea2c74.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\b49c19b6a.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\ddbd81175.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Cleavers\9e250b25f.png,2,8,Cleavers,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\5841a3656.png,1,8,Charlock,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\7b177457d.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\8784b654a.png,11,11,Sugar beet,Sugar beet,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Black-grass\37d85d833.png,0,11,Black-grass,Sugar beet,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\ed9a20b24.png,8,3,Scentless Mayweed,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\b95608a3e.png,8,11,Scentless Mayweed,Sugar beet,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\604fddba7.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Shepherds Purse\b886d79e6.png,9,3,Shepherds Purse,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common wheat\d1e4fc2b4.png,4,4,Common wheat,Common wheat,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\16d4e0dd3.png,1,2,Charlock,Cleavers,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\94613db53.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\c2143cbb6.png,10,8,Small-flowered Cranesbill,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\6d8b4041a.png,1,2,Charlock,Cleavers,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\993fcfaa4.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\974108721.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\3dd3fc94d.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Cleavers\98937154f.png,2,1,Cleavers,Charlock,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\b40d772a4.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\c53eb8d52.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\58aeb692f.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\b89d9f403.png,5,8,Fat Hen,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\de8b3b16b.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\91c7359d1.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Shepherds Purse\ecca0b65c.png,9,4,Shepherds Purse,Common wheat,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\e2462573b.png,5,5,Fat Hen,Fat Hen,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\f1f9ab9b0.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Cleavers\83abc465e.png,2,2,Cleavers,Cleavers,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\6908c743e.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common wheat\0975602f4.png,4,5,Common wheat,Fat Hen,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\c0e365810.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common wheat\5689a8503.png,4,4,Common wheat,Common wheat,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\8788bc3cb.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\fc0a2a9b8.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\98e87074b.png,11,11,Sugar beet,Sugar beet,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\b0aee48c3.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\e4f5d3cf6.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\303835197.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\4c7ef6d25.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\c1d528ca2.png,5,5,Fat Hen,Fat Hen,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\fc0a3eeb0.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Cleavers\124f732d8.png,2,2,Cleavers,Cleavers,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\f284e84bc.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\c291766ce.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\c38a4c31e.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Maize\982130e94.png,7,7,Maize,Maize,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Maize\362eee504.png,7,7,Maize,Maize,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\f5672ef15.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\59cb79559.png,8,3,Scentless Mayweed,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\b2b62db50.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\25b804889.png,6,0,Loose Silky-bent,Black-grass,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\78d0fe480.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\e50666c1f.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\2e1dc6e23.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Maize\b273efc22.png,7,4,Maize,Common wheat,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\d7b6e4654.png,11,11,Sugar beet,Sugar beet,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\04559c69c.png,10,8,Small-flowered Cranesbill,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\96a82a2a2.png,11,11,Sugar beet,Sugar beet,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\0fa930fa9.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\58b8aa1f3.png,6,0,Loose Silky-bent,Black-grass,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Maize\30f76315b.png,7,11,Maize,Sugar beet,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\de0e95661.png,1,8,Charlock,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Cleavers\bd4f2a692.png,2,2,Cleavers,Cleavers,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Shepherds Purse\bfedca16c.png,9,9,Shepherds Purse,Shepherds Purse,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\5ba9f6698.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\78a4d13c5.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\a43014876.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\64176476e.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Cleavers\750c447e0.png,2,2,Cleavers,Cleavers,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Black-grass\595e77ddf.png,0,6,Black-grass,Loose Silky-bent,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\6fe5df5b7.png,11,11,Sugar beet,Sugar beet,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Maize\6e9ff31e7.png,7,7,Maize,Maize,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\2d2397456.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common wheat\eed3033a3.png,4,4,Common wheat,Common wheat,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\c4b7cf7f5.png,5,3,Fat Hen,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Cleavers\6820df17f.png,2,2,Cleavers,Cleavers,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\48ca70ed5.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\bc8889926.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\53c6c6221.png,5,5,Fat Hen,Fat Hen,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common wheat\7d9f34d96.png,4,4,Common wheat,Common wheat,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\5822cf4d1.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\cd16fe7e4.png,5,2,Fat Hen,Cleavers,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\a6d54c45c.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Shepherds Purse\5f125eee7.png,9,3,Shepherds Purse,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\7adff29ac.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\20df07699.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\61a45cb4d.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\5a2274460.png,10,11,Small-flowered Cranesbill,Sugar beet,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\77c4b1d27.png,8,4,Scentless Mayweed,Common wheat,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Black-grass\88fceea2f.png,0,6,Black-grass,Loose Silky-bent,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\91cd35be2.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Cleavers\7e501d74c.png,2,8,Cleavers,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Maize\0419f5bbc.png,7,7,Maize,Maize,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\169afb6aa.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\9c721a7dc.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\43a753822.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\71472bf20.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\055922489.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common wheat\6dfb9a152.png,4,4,Common wheat,Common wheat,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\46c4aeda2.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\379781ae4.png,8,3,Scentless Mayweed,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common wheat\42098546c.png,4,4,Common wheat,Common wheat,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Cleavers\b07aeb162.png,2,2,Cleavers,Cleavers,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\842f5555e.png,5,5,Fat Hen,Fat Hen,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\73e994e5e.png,10,9,Small-flowered Cranesbill,Shepherds Purse,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\1b32b40d8.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\19f14f508.png,10,1,Small-flowered Cranesbill,Charlock,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\ab3b58928.png,11,11,Sugar beet,Sugar beet,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common wheat\d42042a90.png,4,5,Common wheat,Fat Hen,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\741dc05da.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Maize\c08835318.png,7,7,Maize,Maize,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\00b6eee9f.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\fe2016da9.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\880cabce7.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Maize\b9ffd31a7.png,7,7,Maize,Maize,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\c05473022.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\b83843fd5.png,6,0,Loose Silky-bent,Black-grass,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Shepherds Purse\6fe76b379.png,9,3,Shepherds Purse,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Cleavers\491286e9c.png,2,8,Cleavers,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\2e25a0433.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\25d60e020.png,11,11,Sugar beet,Sugar beet,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\c4732c9bf.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Shepherds Purse\fd0d400b6.png,9,8,Shepherds Purse,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Maize\b72a19852.png,7,7,Maize,Maize,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\786df0a52.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Maize\85ae913c3.png,7,3,Maize,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\df28839c9.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\69734d263.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\702261484.png,11,11,Sugar beet,Sugar beet,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\d402cc5ca.png,5,5,Fat Hen,Fat Hen,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\f0e75e3bf.png,5,5,Fat Hen,Fat Hen,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\f770f10e4.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common wheat\ac564c384.png,4,4,Common wheat,Common wheat,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\3fc131cb9.png,11,11,Sugar beet,Sugar beet,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Cleavers\7da3bda82.png,2,8,Cleavers,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\2240f47fd.png,6,5,Loose Silky-bent,Fat Hen,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\42912adf2.png,5,5,Fat Hen,Fat Hen,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common wheat\fc95f5ed2.png,4,4,Common wheat,Common wheat,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\d30507567.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\137f5ea2f.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\cd74f8747.png,6,0,Loose Silky-bent,Black-grass,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Black-grass\4cf922aea.png,0,0,Black-grass,Black-grass,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\9df7399d3.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Maize\12025fcc1.png,7,7,Maize,Maize,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\7178d1aa1.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\f605d4fb8.png,5,4,Fat Hen,Common wheat,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\5281f6020.png,5,5,Fat Hen,Fat Hen,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\a1971cff3.png,5,3,Fat Hen,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\6c2cef408.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Maize\0bdaf1d8f.png,7,7,Maize,Maize,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Shepherds Purse\7a1c3e5b8.png,9,3,Shepherds Purse,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Maize\5a7d10c3d.png,7,7,Maize,Maize,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common wheat\01a2ae45e.png,4,8,Common wheat,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Cleavers\198653e67.png,2,8,Cleavers,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\f7458fedd.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\79506c07d.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\3f84b7aae.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\ea39d1bf1.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\d07b7062b.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Cleavers\85b23f3e6.png,2,2,Cleavers,Cleavers,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\49febdc76.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common wheat\106bfb13a.png,4,4,Common wheat,Common wheat,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\9a3903864.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\1c0f5cdf6.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\cf04964e6.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Shepherds Purse\63555c98b.png,9,9,Shepherds Purse,Shepherds Purse,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\22f1fd645.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\85942cd42.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\18c0f6b8f.png,11,11,Sugar beet,Sugar beet,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\3a4f03cad.png,8,3,Scentless Mayweed,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\6bbc3e3dd.png,6,0,Loose Silky-bent,Black-grass,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\f8abf5974.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\5df190ffb.png,11,11,Sugar beet,Sugar beet,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\bdd598dec.png,6,3,Loose Silky-bent,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\79e819019.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\b7a85bf77.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\6535bc073.png,1,8,Charlock,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\ffbc907bc.png,6,0,Loose Silky-bent,Black-grass,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Black-grass\ab479d343.png,0,6,Black-grass,Loose Silky-bent,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\137126847.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\6d99bec4e.png,11,8,Sugar beet,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\e3279d465.png,5,2,Fat Hen,Cleavers,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\80ca6a2d4.png,11,5,Sugar beet,Fat Hen,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Cleavers\ea343a58f.png,2,2,Cleavers,Cleavers,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\06e9bbeba.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\7dcdd0825.png,11,7,Sugar beet,Maize,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\3b5b81454.png,11,11,Sugar beet,Sugar beet,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\158ac618f.png,5,3,Fat Hen,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\b2f74bf81.png,5,5,Fat Hen,Fat Hen,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Maize\dc7a7bdeb.png,7,7,Maize,Maize,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\302d3c176.png,11,11,Sugar beet,Sugar beet,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\0cc0786cc.png,11,11,Sugar beet,Sugar beet,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\6e04be655.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Shepherds Purse\cd3e9d61c.png,9,3,Shepherds Purse,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\7c05c4f0e.png,11,11,Sugar beet,Sugar beet,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\a1db4ec9e.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common wheat\cb0bc5c02.png,4,4,Common wheat,Common wheat,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\26220c5b7.png,5,11,Fat Hen,Sugar beet,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common wheat\b3817bd71.png,4,4,Common wheat,Common wheat,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Maize\fc02b8466.png,7,7,Maize,Maize,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\133553324.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\6ea9a8d71.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\5861480ff.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\21cb65ed2.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\e08d10fe1.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\4e726de0b.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Maize\749646c56.png,7,7,Maize,Maize,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\b468e967c.png,6,0,Loose Silky-bent,Black-grass,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\ae9b5d027.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\4c28a9000.png,6,6,Loose Silky-bent,Loose Silky-bent,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\d585fe0c7.png,11,11,Sugar beet,Sugar beet,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\d173b40c2.png,11,11,Sugar beet,Sugar beet,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\b1d3ecd6c.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\e0f7fb20b.png,11,5,Sugar beet,Fat Hen,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\bb824511b.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Cleavers\8c0e41a93.png,2,2,Cleavers,Cleavers,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\1ab17251b.png,8,3,Scentless Mayweed,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Shepherds Purse\670b97558.png,9,9,Shepherds Purse,Shepherds Purse,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\3d04b2a31.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common wheat\b6454a013.png,4,4,Common wheat,Common wheat,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Maize\084d21b80.png,7,7,Maize,Maize,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\c48b70c02.png,11,11,Sugar beet,Sugar beet,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\34455bf75.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\e00df1f35.png,3,8,Common Chickweed,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\ed0299f6d.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\6fb06e7ea.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\82e3f3c74.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\fa57f2070.png,8,11,Scentless Mayweed,Sugar beet,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\a9daba74c.png,11,11,Sugar beet,Sugar beet,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\efdd9e2ea.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Shepherds Purse\1b547ac21.png,9,3,Shepherds Purse,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\1eb0d7c5f.png,5,3,Fat Hen,Common Chickweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\f956911a6.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Charlock\d3228543a.png,1,1,Charlock,Charlock,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\d22156fb3.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\b0de6838e.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Sugar beet\008753052.png,11,5,Sugar beet,Fat Hen,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\2ed82c948.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Small-flowered Cranesbill\4f0970770.png,10,10,Small-flowered Cranesbill,Small-flowered Cranesbill,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Loose Silky-bent\8bfc50c8e.png,6,0,Loose Silky-bent,Black-grass,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Black-grass\e5f50d22a.png,0,6,Black-grass,Loose Silky-bent,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Scentless Mayweed\4d2960a00.png,8,8,Scentless Mayweed,Scentless Mayweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Black-grass\129c51855.png,0,11,Black-grass,Sugar beet,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\7a597f825.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Fat Hen\fbd8e91d3.png,5,5,Fat Hen,Fat Hen,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Cleavers\ee1cd35fa.png,2,8,Cleavers,Scentless Mayweed,False
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Common Chickweed\27a78683b.png,3,3,Common Chickweed,Common Chickweed,True
+c:\Users\48573\Desktop\Inzynieria\VI semestr\Automatyczna analiza obrazu\Projekt Analiza obrazu\train\Shepherds Purse\98431cfc6.png,9,3,Shepherds Purse,Common Chickweed,False

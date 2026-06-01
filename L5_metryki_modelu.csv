@@ -1,0 +1,5 @@
+metryka,wartosc
+accuracy,0.6956521739130435
+precision_macro,0.711945830913837
+recall_macro,0.6614441436319329
+f1_macro,0.6655607007500352
